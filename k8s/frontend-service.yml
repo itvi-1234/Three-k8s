@@ -1,0 +1,12 @@
+kind: Service
+apiVersion: v1
+metadata:
+  name:  frontend-service
+  namespace:  three-tier-app
+spec:
+  selector:
+    app:  myapp-frontend
+  type:  ClusterIP
+  ports:
+  - port:  80
+    targetPort:  80
